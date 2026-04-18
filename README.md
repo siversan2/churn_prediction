@@ -54,7 +54,7 @@ Adjusting the prediction threshold significantly improved the model’s ability 
 ---
 
 ## 📷 Visualization
-![alt text](Confusion_matrix.png)
+https://github.com/siversan2/churn_prediction/blob/main/image/Confusion_matrix.png
 ---
 
 ## 🚀 Future Improvements
